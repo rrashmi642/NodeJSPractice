@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+</head>
+<body>
+    <h1>Blog List</h1>
+    <div id="blog-container">
+        <% blogs.forEach(blog => { %>
+            <div class="blog-post">
+                <a href = "/blog/<%=blog.id%>" <h2> <%= blog.title%> </h2> </a>
+                <!-- <h2><%= blog.title %></h2> -->
+                <p><strong>Author:</strong> <%= blog.author %></p>
+                <p><%= blog.content %></p>
+            </div>
+        <% }) %>
+    </div>
+</body>
+</html>

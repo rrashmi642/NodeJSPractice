@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+</head>
+<body>
+    <h1>Blog Details</h1>
+    <ul>
+        <% blogs.forEach(blog =>{
+            %>
+            <li>  
+                    <h2><%= blog.title %></h2>
+                    <p><%= blog.content %></p>
+            </li>
+            <%
+        }) %>
+
+    </ul>
+    
+    
+</body>
+</html>
